@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plásticos Guapacha SAS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+
+    body { background: #f9f9f9; color: #333; }
+
+    /* HEADER */
+    header {
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    header img { height: 60px; }
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      color: #333;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #0044cc; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("empresa.jpg") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h1 { font-size: 3rem; font-weight: 700; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+    .btn {
+      background: #0044cc; color: white; padding: 14px 35px; border-radius: 30px;
+      text-decoration: none; font-weight: 600; font-size: 1rem;
+      transition: 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    .btn:hover { background: #002a80; transform: translateY(-2px); }
+
+    /* SOBRE NOSOTROS */
+    .about {
+      padding: 80px 10%;
+      background: #fff;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+      color: #222;
+    }
+    .about p {
+      font-size: 1.1rem;
+      color: #555;
+      max-width: 900px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* PRODUCTOS */
+    .productos { padding: 80px 10%; text-align: center; }
+    .productos h2 { font-size: 2.5rem; margin-bottom: 20px; font-weight: 700; color: #222; }
+    .productos p { font-size: 1.1rem; margin-bottom: 50px; color: #555; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: white; border-radius: 15px; overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card img { width: 100%; height: 180px; object-fit: contain; padding: 10px; background: #f4f4f4; }
+    .card h3 { font-size: 1.2rem; margin: 15px; font-weight: 600; }
+    .card p { font-size: 0.95rem; margin: 0 15px 20px; color: #666; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+
+    /* CONTACTO */
+    .contacto {
+      padding: 80px 10%;
+      background: #eef2f7;
+    }
+    .contacto h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+      color: #222;
+    }
+    .contacto p { text-align: center; font-size: 1.1rem; margin-bottom: 50px; color: #555; }
+
+    .contacto-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      width: 100%;
+    }
+    button {
+      background: #0044cc;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover { background: #002a80; }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 400px;
+      border: none;
+      border-radius: 15px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .contacto-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* FOOTER */
+    footer {
+      background: #002b5c; color: white; text-align: center;
+      padding: 20px; margin-top: 40px; font-size: 0.9rem;
+    }
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      border-radius: 50%;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .whatsapp-btn img { width: 40px; height: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logo1.png" alt="Logo Plásticos Guapacha">
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#about">Sobre Nosotros</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Fabricación y distribución de envases plásticos</h1>
+    <p>Especialistas en cuñetes de pintura y productos plásticos de alta calidad.</p>
+    <a href="#productos" class="btn">Ver Productos</a>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="about" id="about">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <strong>Plásticos Guapacha SAS</strong> nos dedicamos a la fabricación y distribución de envases plásticos de alta calidad,
+      ofreciendo soluciones confiables para diferentes industrias como alimentos, químicos y pinturas.  
+      <br><br>
+      Contamos con un equipo comprometido y tecnología avanzada para garantizar la durabilidad, seguridad y funcionalidad de cada producto.  
+      Nuestro compromiso es brindar innovación, servicio oportuno y confianza a nuestros clientes en todo el territorio nacional.
+    </p>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="productos" id="productos">
+    <h2>Nuestros Productos</h2>
+    <p>Ofrecemos envases resistentes y duraderos para múltiples industrias.</p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="caneca.png" alt="Caneca plástica 20L">
+        <h3>Caneca Plástica 20L</h3>
+        <p>Ideal para pinturas, químicos y alimentos. Resistente y con tapa hermética.</p>
+      </div>
+      <div class="card">
+        <img src="envase.png" alt="Envase redondo 10L">
+        <h3>Envase Redondo 10L</h3>
+        <p>Diseñado para líquidos y sólidos. Material de alta durabilidad.</p>
+      </div>
+      <div class="card">
+        <img src="tapa.PNG" alt="Tapas plásticas">
+        <h3>Tapas Plásticas</h3>
+        <p>Diversos tamaños y colores para sellar tus productos con seguridad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <h2>Contáctanos</h2>
+    <p>Estamos ubicados en <strong>Calle 7 # 31-31, Puente Aranda, Bogotá</strong></p>
+
+    <div class="contacto-container">
+      <!-- FORM -->
+      <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+
+      <!-- MAP -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9999999999!2d-74.120000!3d4.610000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMzYnMzYuMCJOIDc0wrAwNycyMC4wIlc!5e0!3m2!1ses!2sco!4v0000000000000"></iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Plásticos Guapacha SAS - Todos los derechos reservados
+  </footer>
+
+<a href="https://wa.me/573001112233" class="whatsapp-btn" target="_blank">
+  <img src="whatsapp.png" alt="WhatsApp">
+</a>
+
+</body>
+</html>
